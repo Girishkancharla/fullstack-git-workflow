@@ -1,1 +1,4 @@
-print("Backend service started")
+def health_check():
+    return "Backend is healthy"
+
+print(health_check())
